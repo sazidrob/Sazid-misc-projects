@@ -1,0 +1,17 @@
+{
+  "name": "deep-talk",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A personal, local voice conversation partner for philosophy, politics and theology, powered by Nuance Labs.",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "@nuancelabs/js-sdk": "^0.42.3"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

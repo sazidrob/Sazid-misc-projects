@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Talk</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="top">
+        <div>
+          <h1>Deep Talk</h1>
+          <p class="sub">Philosophy, politics, faith, and everything in between.</p>
+        </div>
+        <div class="status" id="status" data-tone="idle">Ready</div>
+      </header>
+
+      <section class="stage">
+        <div class="video-wrap" id="videoWrap">
+          <video id="avatarVideo" autoplay playsinline muted></video>
+          <audio id="avatarAudio" autoplay></audio>
+          <div class="placeholder" id="placeholder">
+            <p>Press <strong>Start talking</strong> and allow the microphone.</p>
+            <p class="hint">Starting can take up to half a minute.</p>
+          </div>
+          <div class="speaking" id="speaking" hidden>Speaking…</div>
+        </div>
+
+        <aside class="transcript-panel">
+          <h2>Transcript</h2>
+          <div class="transcript" id="transcript" aria-live="polite">
+            <p class="empty" id="emptyNote">What you both say will show up here.</p>
+          </div>
+        </aside>
+      </section>
+
+      <footer class="controls">
+        <button id="startBtn" class="primary">Start talking</button>
+        <button id="muteBtn" disabled>Mute mic</button>
+        <button id="endBtn" class="danger" disabled>End</button>
+        <span class="timer" id="timer"></span>
+      </footer>
+    </main>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
